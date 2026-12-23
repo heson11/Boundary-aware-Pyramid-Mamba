@@ -1,0 +1,13 @@
+{
+  "dataset": "vai",
+  "variant": "without_pfm",
+  "crop": 512,
+  "seed": 42,
+  "recipe": "poly",
+  "epochs": 50,
+  "min_epochs": 20,
+  "patience": 10,
+  "lr_encoder": 2e-05,
+  "lr_decoder": 0.0004,
+  "steps_per_epoch": 192
+}

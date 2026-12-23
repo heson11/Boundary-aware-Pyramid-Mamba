@@ -1,0 +1,5 @@
+numpy<2
+Pillow
+opencv-python-headless
+timm==1.0.22
+einops

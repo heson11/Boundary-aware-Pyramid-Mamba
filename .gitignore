@@ -1,0 +1,10 @@
+__pycache__/
+*.pth
+*.pt
+*.safetensors
+*.tif
+*.zip
+.env*
+runs/
+data/
+.venv/
